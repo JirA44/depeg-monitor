@@ -1,3 +1,13 @@
+## Français
+
+Surveille les écarts de prix de stablecoins sur des plateformes d’échange et peut déclencher des alertes selon des seuils configurés. Exemple : suivre USDT, USDC ou DAI. Les alertes sont informatives et ne constituent pas un conseil financier.
+
+## English
+
+Monitors stablecoin price deviations across exchanges and can trigger alerts at configured thresholds. Example: track USDT, USDC, or DAI. Alerts are informational and are not financial advice.
+
+---
+
 # depeg-monitor
 
 Real-time stablecoin depeg detection and alerting. By [kcolbchain](https://kcolbchain.com) (est. 2015).
